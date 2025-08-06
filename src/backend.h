@@ -9,6 +9,7 @@
 #include "usb/usb-device.h"
 #include "hid/hid-types.h"
 #include "command_transfer.h"
+#include "chrono"
 
 #include <memory>       // For shared_ptr
 #include <functional>   // For function
