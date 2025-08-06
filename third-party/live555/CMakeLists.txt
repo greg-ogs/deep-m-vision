@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 2.8.2)
+cmake_minimum_required(VERSION 3.5.0)
 project(live-download NONE)
 
 set(live_file "${CMAKE_SOURCE_DIR}/third-party/live555/live555-latest.tar.gz")
